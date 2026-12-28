@@ -1,0 +1,16 @@
+arquitetura: filtros 16-32-64-64, densa 64, dropout 0.5, 126177 parâmetros
+dados: train 4000, validation 2473, test 2468
+treino: adam, lr 0.001, batch 64, 8 épocas, seed 42, 4 workers
+época | train_loss train_acc | val_loss val_acc | lr       | tempo
+    1 | 0.7653     51.80%    | 0.6867   55.40%  | 9.65e-4 | 35s *
+    2 | 0.6811     56.77%    | 0.6634   61.63%  | 8.63e-4 | 35s *
+    3 | 0.6585     61.35%    | 0.6370   61.71%  | 7.10e-4 | 35s *
+    4 | 0.6285     65.05%    | 0.6017   68.22%  | 5.28e-4 | 35s *
+    5 | 0.6169     66.40%    | 0.5834   68.90%  | 3.46e-4 | 34s *
+    6 | 0.5880     69.50%    | 0.5508   72.26%  | 1.91e-4 | 35s *
+    7 | 0.5788     70.30%    | 0.5446   73.68%  | 8.73e-5 | 35s *
+    8 | 0.5718     70.75%    | 0.5430   73.31%  | 5.00e-5 | 35s *
+melhor época (menor val_loss): 8
+treino sem dropout/augmentation: loss 0.5419, accuracy 72.85%
+TESTE: loss 0.5717, accuracy 71.03%
+matriz de confusão (teste): gato->gato 829, gato->cachorro 408, cachorro->gato 307, cachorro->cachorro 924

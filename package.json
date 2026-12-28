@@ -1,0 +1,26 @@
+{
+  "name": "cats-vs-dogs-do-zero",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CNN escrita do zero em TypeScript/Node para classificar gatos e cachorros",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dataset": "node src/prepare.ts",
+    "train": "node src/train.ts",
+    "predict": "node src/predict.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^7.1.2"
+  }
+}

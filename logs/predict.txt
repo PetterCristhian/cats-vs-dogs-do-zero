@@ -1,0 +1,8 @@
+samples/cat-2716.jpg: gato (100.0%)  [gato 1.000 | cachorro 0.000]
+samples/cat-4172.jpg: gato (90.9%)  [gato 0.909 | cachorro 0.091]
+samples/cat-7557.jpg: gato (95.5%)  [gato 0.955 | cachorro 0.045]
+samples/cat-8186.jpg: cachorro (52.3%)  [gato 0.477 | cachorro 0.523]
+samples/dog-10492.jpg: cachorro (98.6%)  [gato 0.014 | cachorro 0.986]
+samples/dog-10592.jpg: cachorro (99.6%)  [gato 0.004 | cachorro 0.996]
+samples/dog-1444.jpg: cachorro (88.7%)  [gato 0.113 | cachorro 0.887]
+samples/dog-8180.jpg: gato (53.4%)  [gato 0.534 | cachorro 0.466]
